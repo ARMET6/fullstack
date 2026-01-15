@@ -1,0 +1,33 @@
+div{
+    width: 200px;
+    height: 200px;
+    display: flex;
+}
+/* Palabra clave */
+#aplicacolor1{
+
+background-color: red;
+}
+#aplicacolor2{
+background-color: orange;
+}
+
+#aplicacolor3{
+background-color: yellow;
+}
+#aplicacolor4{
+background-color: green;
+}
+#aplicacolor5{
+background: linear-gradient(90deg, blue, purple);
+}
+#aplicacolor6{
+    background: radial-gradient(blue,green,red,orange);
+}
+
+#ImagenCuadro{
+    width: 100%;
+    height: 100vh;
+
+    background: url(img/AmongUs.png);
+}

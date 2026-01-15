@@ -1,0 +1,22 @@
+h1{
+    color: red;
+    background: rgb(92, 19, 92);
+}
+
+#p1{ 
+    color: green;
+
+}
+
+body{
+    background-color: black;
+}
+
+.grupoP{
+    color: blue;
+}
+
+h1:hover{
+    color: rgb(144, 14, 120);   
+
+} 
